@@ -12,5 +12,5 @@ The MATLAB Characteristic Functions Toolbox (CharFunTool) consists of a set of a
 
 ## CharFunTool v.1.0.1 (2017-09-19)
 
-**First official version of CharFunTool** 
+* **First official version of CharFunTool** 
 
