@@ -4,8 +4,7 @@ functions with matrix argument. The Annals of Statistics 2002.
 
 * The version used with complex parameters (necessary for computing the noncentral CFs) does not work properly (due to the MATLAB standard of using the multivalued functions ?). 
 
-* Moreover, the CFs computed by the approximate hypergeometric functions 1F1(a;b;X) and/or 
-
+* Moreover, the CFs computed by the approximate hypergeometric functions 1F1(a;b;X) and/or 2F1(a,b;c;X) are biased (as CFs are shrinked to 0). Try to find better calibration, cf(t) -> cf(const*t)?
 
 ## HypergeompFqMat 
 * The algorithm was modified from the MATLAB code source provided by Plamen Koev. Works nicely for small set of parameters, in general it could not converge or converges very slowly. 
