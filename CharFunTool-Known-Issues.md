@@ -1,4 +1,4 @@
-## Hypergeom1F1MatApprox & Hypergeom2F1MatApprox
+## Hypergeom1F1MatApprox.m & Hypergeom2F1MatApprox.m
 * The approximate algorithms are based on  Butler and Wood: Laplace approximations for hypergeometric
 functions with matrix argument. The Annals of Statistics 2002. 
 
